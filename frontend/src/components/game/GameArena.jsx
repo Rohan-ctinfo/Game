@@ -1,6 +1,6 @@
 ﻿import { useMemo, useState } from 'react';
 import { useGameStore } from '../../store/game.store';
-import LudoBoard from './LudoBoard';
+import PhaserLudoBoard from './PhaserLudoBoard';
 
 export default function GameArena({ onPlayAction, onRollDice, myUserId }) {
   const [power, setPower] = useState(60);
@@ -65,11 +65,12 @@ export default function GameArena({ onPlayAction, onRollDice, myUserId }) {
             <button onClick={onRollDice} disabled={!canRoll}>Roll Dice</button>
             <div className="dice-face">{diceValue || '-'}</div>
           </div>
-          <LudoBoard
+          <PhaserLudoBoard
             ludoPlayers={ludoPlayers}
             movableTokenIds={movableTokenIds}
             canSelectTokens={canSelectTokens}
             myUserId={myUserId}
+            diceValue={diceValue}
             onTokenClick={(tokenId) => onPlayAction({ tokenId })}
           />
           {canSelectTokens ? <small>Select a highlighted token.</small> : null}

@@ -176,6 +176,23 @@ button:disabled { opacity: 0.55; cursor: not-allowed; }
   display: block;
 }
 
+.phaser-ludo-container {
+  margin-top: 10px;
+  width: 100%;
+  max-width: 680px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.phaser-ludo-container canvas {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 12px;
+}
+
 .sidebar .player-card {
   border: 1px solid #e8d0af;
   border-radius: 12px;
